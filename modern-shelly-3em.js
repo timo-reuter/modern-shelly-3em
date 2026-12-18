@@ -224,7 +224,7 @@ class ModernShelly3emCard extends HTMLElement {
     if (abs >= 1000) {
       return `${Math.round(abs).toLocaleString('de-DE')} kWh`;
     }
-    return `${this._fmtNum(abs, 1)} kWh`;
+    return `${this._fmtNum(abs, 2)} kWh`;
   }
 
   _renderSkeleton() {
